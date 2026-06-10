@@ -1,0 +1,207 @@
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    padding:20px;
+    font-family:sans-serif;
+    background:#f4f4f4;
+    color:#222;
+}
+
+header{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+h1{
+    margin:0;
+}
+
+.panel{
+    background:white;
+    border-radius:10px;
+    padding:20px;
+    margin-bottom:20px;
+    box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+
+button{
+    cursor:pointer;
+    padding:8px 12px;
+    border:none;
+    border-radius:6px;
+    background:#4a6cf7;
+    color:white;
+    font-size:14px;
+}
+
+button:hover{
+    opacity:0.9;
+}
+
+input{
+    padding:6px;
+    border:1px solid #ccc;
+    border-radius:6px;
+}
+
+#npcContainer{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    margin-top:15px;
+}
+
+.npc-card{
+    border:1px solid #ddd;
+    border-radius:10px;
+    padding:15px;
+    background:#fafafa;
+}
+
+.npc-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:15px;
+}
+
+.npc-header h3{
+    margin:0;
+}
+
+.delete-npc-btn{
+    background:#d9534f;
+}
+
+.delete-npc-btn:hover{
+    background:#c9302c;
+}
+
+.npc-info{
+    display:grid;
+    grid-template-columns:
+        repeat(auto-fit,minmax(150px,1fr));
+    gap:10px;
+    margin-bottom:15px;
+}
+
+.npc-info label{
+    display:flex;
+    flex-direction:column;
+    gap:4px;
+}
+
+.skills{
+    border-top:1px solid #ddd;
+    padding-top:15px;
+}
+
+.skills h4{
+    margin-top:0;
+}
+
+.skill-container{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    margin-top:10px;
+}
+
+.skill-row{
+    display:grid;
+    grid-template-columns:
+        2fr
+        1fr
+        1fr
+        auto;
+    gap:10px;
+    align-items:center;
+}
+
+.delete-skill-btn{
+    background:#e67e22;
+}
+
+.delete-skill-btn:hover{
+    background:#d35400;
+}
+
+#battleBtn{
+    margin-bottom:15px;
+}
+
+#battleResult{
+    min-height:120px;
+    padding:15px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    background:#fafafa;
+    white-space:pre-wrap;
+}
+
+.evade-area{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+    align-items:end;
+    margin-bottom:15px;
+}
+
+.evade-area label{
+    display:flex;
+    flex-direction:column;
+    gap:4px;
+}
+
+#evadeResult{
+    min-height:60px;
+    padding:15px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    background:#fafafa;
+    white-space:pre-wrap;
+}
+
+.success{
+    color:#2e8b57;
+    font-weight:bold;
+}
+
+.failure{
+    color:#c0392b;
+    font-weight:bold;
+}
+
+.critical{
+    color:#8e44ad;
+    font-weight:bold;
+}
+
+.fumble{
+    color:#e74c3c;
+    font-weight:bold;
+}
+
+.turn-block{
+    border-bottom:1px solid #ddd;
+    padding:10px 0;
+}
+
+.turn-block:last-child{
+    border-bottom:none;
+}
+
+@media(max-width:700px){
+
+    .skill-row{
+        grid-template-columns:1fr;
+    }
+
+    .evade-area{
+        flex-direction:column;
+        align-items:stretch;
+    }
+}

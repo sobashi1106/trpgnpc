@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRPG NPC管理ツール</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>TRPG NPC管理ツール</h1>
+    </header>
+
+    <main>
+
+        <!-- NPC管理 -->
+        <section class="panel">
+
+            <h2>NPC一覧</h2>
+
+            <button id="addNpcBtn">
+                NPC追加
+            </button>
+
+            <div id="npcContainer">
+
+                <!-- NPCはここに追加される -->
+
+            </div>
+
+        </section>
+
+        <!-- 戦闘 -->
+        <section class="panel">
+
+            <h2>戦闘</h2>
+
+            <button id="battleBtn">
+                ターン実行
+            </button>
+
+            <div id="battleResult">
+
+                戦闘ログがここに表示されます
+
+            </div>
+
+        </section>
+
+        <!-- 回避ロール -->
+        <section class="panel">
+
+            <h2>回避判定</h2>
+
+            <div class="evade-area">
+
+                <label>
+                    名前
+                    <input
+                        type="text"
+                        id="evadeName"
+                        placeholder="対象名"
+                    >
+                </label>
+
+                <label>
+                    回避率
+                    <input
+                        type="number"
+                        id="evadeRate"
+                        min="0"
+                        max="100"
+                        value="30"
+                    >
+                </label>
+
+                <button id="evadeBtn">
+                    回避ロール
+                </button>
+
+            </div>
+
+            <div id="evadeResult">
+
+                回避結果がここに表示されます
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- NPCテンプレート -->
+    <template id="npcTemplate">
+
+        <div class="npc-card">
+
+            <div class="npc-header">
+
+                <h3>NPC</h3>
+
+                <button class="delete-npc-btn">
+                    NPC削除
+                </button>
+
+            </div>
+
+            <div class="npc-info">
+
+                <label>
+                    名前
+                    <input
+                        type="text"
+                        class="npc-name"
+                        value="新しいNPC"
+                    >
+                </label>
+
+                <label>
+                    HP
+                    <input
+                        type="number"
+                        class="npc-hp"
+                        value="20"
+                        min="0"
+                    >
+                </label>
+
+                <label>
+                    回避率
+                    <input
+                        type="number"
+                        class="npc-evade"
+                        value="30"
+                        min="0"
+                        max="100"
+                    >
+                </label>
+
+                <label>
+                    敏捷値
+                    <input
+                        type="number"
+                        class="npc-agi"
+                        value="10"
+                    >
+                </label>
+
+            </div>
+
+            <div class="skills">
+
+                <h4>技一覧</h4>
+
+                <button class="add-skill-btn">
+                    技追加
+                </button>
+
+                <div class="skill-container">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </template>
+
+    <!-- 技テンプレート -->
+    <template id="skillTemplate">
+
+        <div class="skill-row">
+
+            <input
+                type="text"
+                class="skill-name"
+                placeholder="技名"
+                value="攻撃"
+            >
+
+            <input
+                type="number"
+                class="skill-rate"
+                min="0"
+                max="100"
+                value="70"
+                placeholder="成功率"
+            >
+
+            <input
+                type="text"
+                class="skill-damage"
+                value="1D6+2"
+                placeholder="ダメージ"
+            >
+
+            <button class="delete-skill-btn">
+                削除
+            </button>
+
+        </div>
+
+    </template>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
