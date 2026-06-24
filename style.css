@@ -139,7 +139,6 @@ input{
     border:1px solid #ddd;
     border-radius:8px;
     background:#fafafa;
-    white-space:pre-wrap;
 }
 
 .evade-area{
@@ -162,7 +161,6 @@ input{
     border:1px solid #ddd;
     border-radius:8px;
     background:#fafafa;
-    white-space:pre-wrap;
 }
 
 .success{
